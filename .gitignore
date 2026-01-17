@@ -1,0 +1,22 @@
+# --- Ignorar Sistema e IDE ---
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+
+# --- Ignorar Ambiente Virtual ---
+.venv/
+env/
+venv/
+
+# --- Ignorar Compilação e Instaladores (PESADOS) ---
+build/
+dist/
+output/     <--- ESSA LINHA É CRUCIAL (bloqueia o instalador de 111MB)
+*.spec
+
+# --- Ignorar Binários do FFmpeg (PESADOS) ---
+ffmpeg/*.exe
+ffmpeg/ffmpeg
+ffmpeg/ffplay
+ffmpeg/ffprobe
